@@ -133,6 +133,16 @@ export function archiveRecord(input, draft, limits) {
   const policy = readPolicy(limits);
   const report = analyseCapture(run);
   const decision = evaluateBudget(report, policy, document);
+  const seal = run.seal ? {
+    verdict: run.seal.verdict,
+    status: run.seal.status,
+    complete: run.seal.complete,
+    timedOut: run.seal.timedOut === true,
+    required: run.seal.required ?? [],
+    verified: run.seal.verified ?? [],
+    pending: run.seal.pending ?? [],
+    missing: run.seal.missing ?? []
+  } : { verdict: "ordinary", status: "ordinary", complete: true, required: [], verified: [], pending: [], missing: [] };
   return {
     id: run.id,
     saved: Date.now(),
@@ -146,6 +156,10 @@ export function archiveRecord(input, draft, limits) {
       documentId: document.id,
       revision: document.revision,
       status: decision.status,
+      seal: seal.verdict,
+      sealComplete: seal.complete,
+      nativeRequired: seal.required.length,
+      nativePending: seal.pending.length,
       operations: report.rows.length,
       epoch: run.origin + run.start,
       duration: run.end - run.start,

@@ -1,5 +1,31 @@
 import { commandInfo } from "../editor/commands.js";
+import { sealLabel } from "../capture/seal.js";
 import { dataTable, definition, element, labelControl, ms, optionsFor, button } from "./dom.js";
+
+function sealBanner(seal) {
+  if (!seal) {
+    return element("p", { className: "seal-banner seal-banner--idle",
+      text: "Finish the recording to seal the volume and check designated native events." });
+  }
+  const classes = ["seal-banner", "seal-banner--" + seal.verdict];
+  const title = sealLabel(seal.verdict);
+  let detail;
+  if (seal.verdict === "ordinary") {
+    detail = "No edit was designated for native-event acceptance; the recording ends on the standard path.";
+  } else if (seal.verdict === "verified") {
+    detail = "Complete native evidence within the time limit for edit" +
+      (seal.verified.length === 1 ? " " : "s ") + seal.verified.join(", ") + ".";
+  } else {
+    const ids = seal.missing.map(item => "#" + item.id + " (" + item.reasons.join(", ") + ")").join("; ");
+    detail = "Time limit elapsed without complete evidence for " +
+      (seal.required.length === 1 ? "edit " : "edits ") + seal.pending.join(", ") +
+      ". Issued as pending supplementary recording (待补录)." + (ids ? " Missing: " + ids : "");
+  }
+  return element("div", { className: classes.join(" "), role: "status", "data-seal": seal.verdict },
+    element("strong", { text: title }),
+    element("p", { text: detail })
+  );
+}
 
 function auditCounts(report) {
   const totals = report.totals;
@@ -47,12 +73,16 @@ function eventDetails(row) {
 
 function operationDetails(row, op) {
   const card = element("section", { className: "inspection" });
+  const nativeState = row.nativeRequired
+    ? (row.native ? "Verified by native event " + row.native.interaction : "Awaiting native event evidence")
+    : "Not designated";
   card.append(
     element("h3", { text: "Edit " + row.id + " · " + commandInfo(row.kind).label }),
     definition([
       ["Owner", row.owner],
       ["Browser input", row.event],
       ["Trusted", row.trusted ? "Yes" : "No"],
+      ["Native event check", nativeState],
       ["Target block", row.target],
       ["Changed blocks", row.touched.join(", ")],
       ["Revision", op.before + " → " + op.after],
@@ -119,13 +149,16 @@ export class EvidencePane {
   #records;
   #list;
   #summary;
+  #seal;
   #detail;
   #nativeList;
+  #toggleNative;
   #selected = null;
   #page = 0;
   #nativePage = 0;
 
-  constructor(root) {
+  constructor(root, callbacks = {}) {
+    this.#toggleNative = callbacks.toggleNative ?? null;
     this.#owner = element("select", { "aria-label": "Filter by owner" });
     this.#order = element("select", { "aria-label": "Sort edits" });
     optionsFor(this.#order, [
@@ -147,11 +180,13 @@ export class EvidencePane {
       this.#renderNative();
     });
     this.#summary = element("div");
+    this.#seal = element("div");
     this.#list = element("div");
     this.#detail = element("div");
     this.#nativeList = element("div");
     root.append(
       this.#summary,
+      this.#seal,
       element("div", { className: "filters" },
         labelControl("Owner", this.#owner),
         labelControl("Order", this.#order)
@@ -181,6 +216,7 @@ export class EvidencePane {
     } else {
       this.#summary.textContent = "Record an edit to inspect its event and preview.";
     }
+    this.#seal.replaceChildren(sealBanner(run?.seal ?? null));
     this.#renderEdits();
     this.#renderNative();
   }
@@ -215,19 +251,44 @@ export class EvidencePane {
     if (!page.some(row => row.id === this.#selected)) {
       this.#selected = page[0]?.id;
     }
-    const data = page.map(row => [
-      button("#" + row.id + " " + row.kind, () => {
-        this.#selected = row.id;
-        this.#displayDetail();
-      }),
-      row.owner,
-      ms(row.elapsed),
-      ms(row.exclusive),
-      ms(row.shared),
-      row.complete ? "Confirmed" : "Incomplete"
-    ]);
+    const sealed = this.#run?.state === "sealed";
+    const data = page.map(row => {
+      const nativeCheck = element("input", {
+        type: "checkbox",
+        className: "native-require",
+        id: "native-require-edit-" + row.id,
+        checked: row.nativeRequired,
+        disabled: sealed,
+        "aria-label": "Require native-event verification for edit " + row.id,
+        title: sealed
+          ? (row.nativeRequired ? "Designated; seal verdict: " + (row.native ? "verified" : "pending supplement") : "Not designated")
+          : "Designate this edit for native-event acceptance at finish"
+      });
+      nativeCheck.addEventListener("change", () => {
+        this.#toggleNative?.(row.id, nativeCheck.checked);
+      });
+      const stateText = sealed
+        ? (row.nativeRequired ? (row.native ? "Verified" : "Missing") : "—")
+        : (row.nativeRequired ? "Required" : "Toggle");
+      const cell = element("label", {
+        className: "native-check-cell" + (row.nativeRequired ? " is-required" : ""),
+        for: "native-require-edit-" + row.id
+      }, nativeCheck, element("span", { text: stateText }));
+      return [
+        button("#" + row.id + " " + row.kind, () => {
+          this.#selected = row.id;
+          this.#displayDetail();
+        }),
+        row.owner,
+        ms(row.elapsed),
+        ms(row.exclusive),
+        ms(row.shared),
+        row.complete ? "Confirmed" : "Incomplete",
+        cell
+      ];
+    });
     this.#list.replaceChildren(
-      dataTable(["Edit", "Owner", "Result", "Exclusive", "Shared", "Evidence"], data),
+      dataTable(["Edit", "Owner", "Result", "Exclusive", "Shared", "Evidence", "Native check"], data),
       this.#pages(this.#page, rows.length, next => {
         this.#page = next;
         this.#renderEdits();

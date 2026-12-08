@@ -12,8 +12,10 @@ export function element(tag, options = {}, ...children) {
       Object.assign(node.dataset, value);
     } else if (key === "onClick") {
       node.addEventListener("click", value);
-    } else if (key === "hidden" || key === "disabled") {
+    } else if (key === "checked" || key === "disabled" || key === "hidden") {
       node[key] = Boolean(value);
+    } else if (key === "value" && (tag === "input" || tag === "select" || tag === "textarea")) {
+      node.value = value;
     } else {
       node.setAttribute(key, String(value));
     }

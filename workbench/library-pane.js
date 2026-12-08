@@ -2,7 +2,18 @@ import { compareDocuments, compareRuns } from "../archive/compare.js";
 import { analyseCapture } from "../attribution/report.js";
 import { evaluateBudget, explainReason } from "../release/gate.js";
 import { editionFilename } from "../release/edition.js";
+import { sealLabel } from "../capture/seal.js";
 import { element, button, dataTable, definition, downloadJson, atTime, ms, labelControl } from "./dom.js";
+
+function sealCell(row) {
+  const verdict = row.seal ?? "ordinary";
+  const text = verdict === "ordinary" ? "Ordinary" : sealLabel(verdict);
+  return element("span", {
+    className: "seal-tag seal-tag--" + verdict,
+    text: text + (Number.isInteger(row.nativePending) && row.nativePending > 0
+      ? " · " + row.nativePending + " missing" : "")
+  });
+}
 
 function signed(value) {
   if (!Number.isFinite(value)) {
@@ -106,9 +117,10 @@ export class LibraryPane {
       atTime(row.epoch),
       row.operations,
       ms(row.duration),
-      row.status
+      row.status,
+      sealCell(row)
     ]);
-    this.#list.replaceChildren(dataTable(["Recording", "Started", "Edits", "Duration", "Budget"], rows));
+    this.#list.replaceChildren(dataTable(["Recording", "Started", "Edits", "Duration", "Budget", "Native seal"], rows));
   }
 
   async #open(id) {
@@ -123,11 +135,16 @@ export class LibraryPane {
     }
     const report = analyseCapture(record.run);
     const decision = evaluateBudget(report, record.policy, record.document);
+    const seal = record.run.seal ?? null;
     const meta = definition([
       ["Manuscript", record.document.title],
       ["Final revision", record.document.revision],
       ["Capture profile", record.policy.name],
       ["Capture decision", decision.status],
+      ["Seal verdict", seal ? sealLabel(seal.verdict) : "Ordinary recording"],
+      ["Designated native checks", seal
+        ? seal.required.length + " required · " + seal.verified.length + " verified · " + seal.pending.length + " pending"
+        : "None"],
       ["Confirmed native events", report.totals.matched],
       ["Raw entries", record.run.native.length]
     ]);

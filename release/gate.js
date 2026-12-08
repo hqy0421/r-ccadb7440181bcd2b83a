@@ -62,6 +62,17 @@ export function evaluateBudget(report, input, document) {
         ids: incomplete.map(row => row.id)
       }));
     }
+    const nativePending = report.rows.filter(row => row.nativeRequired && !row.native);
+    if (nativePending.length) {
+      reasons.push(reason("hold", "native-verification-pending", {
+        ids: nativePending.map(row => row.id)
+      }));
+    }
+    if (report.seal?.verdict === "pending-supplement" && !nativePending.length) {
+      reasons.push(reason("hold", "native-verification-pending", {
+        ids: report.seal.pending ?? []
+      }));
+    }
     for (const [owner, limits] of Object.entries(policy.owners)) {
       const summary = report.owners.find(item => item.owner === owner);
       reasons.push(...inspectOwner(owner, limits, summary));
@@ -88,6 +99,12 @@ export function explainReason(item) {
       return item.observed + " evidence entries were dropped";
     case "unconfirmed-edit":
       return "No trusted, confirmed result for edits " + item.ids.join(", ");
+    case "native-verification-pending":
+      return "Native-event evidence still missing for designated edits " +
+        item.ids.join(", ") + " — seal issued as pending supplementary recording";
+    case "seal-pending-supplement":
+      return "The recording was sealed as pending supplementary recording for edits " +
+        (item.ids ?? []).join(", ");
     case "different-revision":
       return "The current draft differs from the recording end revision";
     case "still-recording":

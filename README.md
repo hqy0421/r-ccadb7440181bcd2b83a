@@ -22,6 +22,16 @@ Open http://127.0.0.1:4173 in Chrome or Edge. The server listens only on the loc
 4. Open **Adjust owner limits** and lower the writing result limit to zero. The budget blocks issuance. Restore a higher limit and choose **Issue edition** to download the current version and its approval. An additional edit makes the old evidence stale.
 5. Open a recording from **Local archive** to download the evidence or compare it with a second completed recording. The archive is held in IndexedDB for the loopback origin.
 
+### Sealing native-event acceptance
+
+When the person in charge finishes a recording, the run is sealed into one archive volume. Tick **Require native-event check for new edits** before recording to designate every new text edit for native-event acceptance; the **Native check** column in **Interaction evidence** also toggles designation per edit while recording (and is frozen once sealed).
+
+- A designated edit is verified only when its trusted DOM input matches a native Event Timing record (same control and time bucket) **and** its preview receipt reports the matching revision.
+- The finish click sets a hard cutoff. Evidence for edits that happened before the click is admitted even when the native record or preview receipt arrives after the preview callback; native events whose own timestamp is after the click are excluded from the volume and counted as `excludedAfterClose`.
+- The seal waits for late evidence up to the native deadline (2000 ms by default, configurable via the recorder `nativeDeadline` option). As soon as every designated edit is complete the seal issues as `verified` without waiting out the deadline; the release budget can then pass and edition issuance is allowed.
+- If evidence is still missing when the deadline elapses, the volume is still archived but the seal is issued as `pending-supplement` (待补录) listing the missing edit ids. The budget emits a `native-verification-pending` hold and **Issue edition** stays disabled until the supplementary record is supplied.
+- A recording with no designated edits follows the old path and finishes immediately as an `ordinary` seal with no waiting.
+
 ## Run the native checks
 
 ```powershell

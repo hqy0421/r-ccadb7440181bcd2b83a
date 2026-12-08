@@ -64,6 +64,7 @@ export function analyseCapture(run) {
   const rows = run.operations.map((op, index) => {
     const phases = previewPhases(op);
     const account = cost.accounts.get(op.id);
+    const native = nativePhases(bindings.byOperation.get(op.id));
     return {
       id: op.id,
       owner: op.owner,
@@ -73,13 +74,15 @@ export function analyseCapture(run) {
       revision: op.after,
       event: op.input.name,
       trusted: op.input.trusted,
+      nativeRequired: op.nativeRequired === true,
       complete: phases.ready && op.input.trusted,
+      nativeVerified: op.nativeRequired === true && native !== null,
       elapsed: phases.elapsed,
       handler: phases.handler,
       exclusive: account.exclusive,
       shared: account.shared,
       phases,
-      native: nativePhases(bindings.byOperation.get(op.id)),
+      native,
       animations: animationLinks(windows[index], animations)
     };
   });
@@ -88,6 +91,9 @@ export function analyseCapture(run) {
     documentId: run.documentId,
     lastRevision: run.lastRevision,
     state: run.state,
+    seal: run.seal ?? null,
+    cutoff: Number.isFinite(run.cutoff) ? run.cutoff : null,
+    excludedAfterClose: run.excludedAfterClose ?? 0,
     start: run.start,
     end: run.end,
     capabilities: { ...run.capabilities },

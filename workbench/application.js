@@ -52,6 +52,7 @@ export class Workbench {
   #title;
   #editArea;
   #proofArea;
+  #nativeRequired;
 
   constructor(root) {
     this.#root = root;
@@ -67,6 +68,17 @@ export class Workbench {
     this.#sample = element("select", { id: "sample" });
     optionsFor(this.#sample, manuscripts, draft.id);
     this.#label = element("input", { id: "label", maxlength: 80, placeholder: "Optional recording name" });
+    this.#nativeRequired = element("input", {
+      type: "checkbox",
+      id: "native-required",
+      checked: false,
+      "aria-label": "Designate new edits for native-event verification"
+    });
+    const nativeDefault = element("label", {
+      className: "field field--native",
+      for: "native-required",
+      title: "When checked, every new edit is designated for native-event acceptance; at finish the seal waits for its native evidence up to the time limit."
+    }, this.#nativeRequired, element("span", { text: "Require native-event check for new edits" }));
     this.#start = button("Start recording", () => this.#startRun(), { id: "start", className: "primary" });
     this.#finish = button("Finish recording", () => this.#seal(), { id: "finish" });
     this.#message = element("output", { id: "message", role: "status" });
@@ -77,7 +89,9 @@ export class Workbench {
     const evidence = element("div");
     const budget = element("div");
     const archive = element("div");
-    this.#evidence = new EvidencePane(evidence);
+    this.#evidence = new EvidencePane(evidence, {
+      toggleNative: (id, required) => this.#toggleNative(id, required)
+    });
     this.#budget = new BudgetPane(budget, () => this.#update(), () => this.#issue(),
       message => this.#fail(new Error(message)));
     this.#archive = new LibraryPane(archive, this.#library,
@@ -87,6 +101,7 @@ export class Workbench {
       element("div", { className: "capture-controls" },
         labelControl("Manuscript", this.#sample),
         labelControl("Recording label", this.#label),
+        nativeDefault,
         this.#start,
         this.#finish,
         this.#status
@@ -156,9 +171,29 @@ export class Workbench {
     this.#recorder.start(this.#session.document, this.#label.value);
     this.#sealed = null;
     this.#report = null;
+    this.#message.dataset.seal = "";
     this.#evidence.update(null, null);
     announce(this.#message, "Recording manuscript changes");
     this.#update();
+  }
+
+  #refreshEvidence() {
+    const run = this.#recorder.snapshot();
+    this.#evidence.update(run, run ? analyseCapture(run) : null);
+  }
+
+  #toggleNative(id, required) {
+    if (this.#busy) {
+      return;
+    }
+    const result = this.#recorder.designate(id, required);
+    if (!result) {
+      return;
+    }
+    this.#refreshEvidence();
+    announce(this.#message, required
+      ? "Edit " + id + " designated for native-event verification"
+      : "Edit " + id + " no longer requires native-event verification");
   }
 
   #edit(command, input) {
@@ -166,7 +201,9 @@ export class Workbench {
       return;
     }
     try {
-      const ticket = this.#recorder.begin(input, command, this.#session.document);
+      const ticket = this.#recorder.begin(input, command, this.#session.document, {
+        nativeRequired: this.#nativeRequired?.checked === true
+      });
       const edit = this.#session.dispatch(command);
       if (!edit) {
         return;
@@ -177,6 +214,7 @@ export class Workbench {
       this.#frames.schedule(edit.document,
         doc => this.#preview.apply(doc),
         receipt => this.#recorder.acknowledge(key, receipt));
+      this.#refreshEvidence();
       if (this.#recorder.state !== "recording") {
         this.#update();
       }
@@ -198,7 +236,21 @@ export class Workbench {
       this.#evidence.update(this.#sealed, this.#report);
       await this.#library.save(this.#sealed, this.#session.document, this.#budget.policy);
       await this.#archive.refresh();
-      announce(this.#message, "Recording sealed and archived");
+      const seal = this.#sealed.seal ?? null;
+      this.#message.dataset.seal = seal?.verdict ?? "ordinary";
+      if (seal?.verdict === "pending-supplement") {
+        announce(this.#message,
+          "Sealed as pending supplementary recording (待补录) for designated edit" +
+          (seal.pending.length === 1 ? " " : "s ") + seal.pending.join(", ") +
+          "; the volume is archived and awaits the missing native evidence");
+      } else if (seal?.verdict === "verified") {
+        announce(this.#message,
+          "Recording sealed with native-event verification for edit" +
+          (seal.verified.length === 1 ? " " : "s ") + seal.verified.join(", ") +
+          " and archived");
+      } else {
+        announce(this.#message, "Recording sealed and archived");
+      }
     } catch (error) {
       this.#fail(error);
     } finally {
@@ -238,6 +290,7 @@ export class Workbench {
     this.#start.disabled = active || this.#busy;
     this.#finish.disabled = state !== "recording" || this.#busy;
     this.#label.disabled = active || this.#busy;
+    this.#nativeRequired.disabled = this.#busy;
     this.#status.textContent = state;
     this.#status.dataset.state = state;
     this.#editor.setLocked(this.#busy);
