@@ -1,0 +1,2599 @@
+{
+  "id": "survey-ledger",
+  "title": "Estuary survey ledger",
+  "revision": 0,
+  "blocks": [
+    {
+      "id": "section-0",
+      "kind": "heading",
+      "depth": 1,
+      "text": "Transect 1 · western marsh"
+    },
+    {
+      "id": "reading-0-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 1.1, western marsh. The field party recorded 0.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-0-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 1.2, low crossing. The field party recorded 0.5 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-0-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 1.3, old wharf. The field party recorded 0.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-0-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 1.4, south inlet. The field party recorded 1.1 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-0-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 1.5, gravel shelf. The field party recorded 1.4 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-0-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 1.6, upper bend. The field party recorded 1.7 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-0-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 1.7, landing steps. The field party recorded 2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-0-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 1.8, sluice meadow. The field party recorded 2.3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "section-1",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 2 · low crossing"
+    },
+    {
+      "id": "reading-1-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 2.1, low crossing. The field party recorded 0.9 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-1-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 2.2, old wharf. The field party recorded 1.2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-1-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 2.3, south inlet. The field party recorded 1.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-1-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 2.4, gravel shelf. The field party recorded 1.8 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-1-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 2.5, upper bend. The field party recorded 2.1 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-1-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 2.6, landing steps. The field party recorded 2.4 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-1-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 2.7, sluice meadow. The field party recorded 2.7 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-1-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 2.8, western marsh. The field party recorded 3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "section-2",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 3 · old wharf"
+    },
+    {
+      "id": "reading-2-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 3.1, old wharf. The field party recorded 1.6 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-2-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 3.2, south inlet. The field party recorded 1.9 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-2-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 3.3, gravel shelf. The field party recorded 2.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-2-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 3.4, upper bend. The field party recorded 2.5 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-2-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 3.5, landing steps. The field party recorded 2.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-2-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 3.6, sluice meadow. The field party recorded 3.1 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-2-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 3.7, western marsh. The field party recorded 3.4 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-2-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 3.8, low crossing. The field party recorded 3.7 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "section-3",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 4 · south inlet"
+    },
+    {
+      "id": "reading-3-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 4.1, south inlet. The field party recorded 2.3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-3-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 4.2, gravel shelf. The field party recorded 2.6 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-3-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 4.3, upper bend. The field party recorded 2.9 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-3-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 4.4, landing steps. The field party recorded 3.2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-3-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 4.5, sluice meadow. The field party recorded 3.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-3-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 4.6, western marsh. The field party recorded 3.8 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-3-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 4.7, low crossing. The field party recorded 0.4 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-3-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 4.8, old wharf. The field party recorded 0.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "section-4",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 5 · gravel shelf"
+    },
+    {
+      "id": "reading-4-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 5.1, gravel shelf. The field party recorded 3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-4-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 5.2, upper bend. The field party recorded 3.3 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-4-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 5.3, landing steps. The field party recorded 3.6 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-4-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 5.4, sluice meadow. The field party recorded 0.2 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-4-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 5.5, western marsh. The field party recorded 0.5 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-4-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 5.6, low crossing. The field party recorded 0.8 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-4-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 5.7, old wharf. The field party recorded 1.1 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-4-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 5.8, south inlet. The field party recorded 1.4 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "section-5",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 6 · upper bend"
+    },
+    {
+      "id": "reading-5-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 6.1, upper bend. The field party recorded 3.7 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-5-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 6.2, landing steps. The field party recorded 0.3 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-5-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 6.3, sluice meadow. The field party recorded 0.6 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-5-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 6.4, western marsh. The field party recorded 0.9 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-5-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 6.5, low crossing. The field party recorded 1.2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-5-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 6.6, old wharf. The field party recorded 1.5 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-5-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 6.7, south inlet. The field party recorded 1.8 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-5-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 6.8, gravel shelf. The field party recorded 2.1 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "section-6",
+      "kind": "heading",
+      "depth": 1,
+      "text": "Transect 7 · landing steps"
+    },
+    {
+      "id": "reading-6-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 7.1, landing steps. The field party recorded 0.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-6-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 7.2, sluice meadow. The field party recorded 1 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-6-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 7.3, western marsh. The field party recorded 1.3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-6-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 7.4, low crossing. The field party recorded 1.6 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-6-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 7.5, old wharf. The field party recorded 1.9 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-6-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 7.6, south inlet. The field party recorded 2.2 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-6-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 7.7, gravel shelf. The field party recorded 2.5 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-6-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 7.8, upper bend. The field party recorded 2.8 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "section-7",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 8 · sluice meadow"
+    },
+    {
+      "id": "reading-7-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 8.1, sluice meadow. The field party recorded 1.4 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-7-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 8.2, western marsh. The field party recorded 1.7 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-7-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 8.3, low crossing. The field party recorded 2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-7-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 8.4, old wharf. The field party recorded 2.3 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-7-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 8.5, south inlet. The field party recorded 2.6 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-7-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 8.6, gravel shelf. The field party recorded 2.9 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-7-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 8.7, upper bend. The field party recorded 3.2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-7-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 8.8, landing steps. The field party recorded 3.5 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "section-8",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 9 · western marsh"
+    },
+    {
+      "id": "reading-8-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 9.1, western marsh. The field party recorded 2.1 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-8-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 9.2, low crossing. The field party recorded 2.4 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-8-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 9.3, old wharf. The field party recorded 2.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-8-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 9.4, south inlet. The field party recorded 3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-8-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 9.5, gravel shelf. The field party recorded 3.3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-8-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 9.6, upper bend. The field party recorded 3.6 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-8-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 9.7, landing steps. The field party recorded 0.2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-8-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 9.8, sluice meadow. The field party recorded 0.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "section-9",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 10 · low crossing"
+    },
+    {
+      "id": "reading-9-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 10.1, low crossing. The field party recorded 2.8 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-9-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 10.2, old wharf. The field party recorded 3.1 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-9-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 10.3, south inlet. The field party recorded 3.4 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-9-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 10.4, gravel shelf. The field party recorded 3.7 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-9-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 10.5, upper bend. The field party recorded 0.3 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-9-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 10.6, landing steps. The field party recorded 0.6 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-9-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 10.7, sluice meadow. The field party recorded 0.9 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-9-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 10.8, western marsh. The field party recorded 1.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "section-10",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 11 · old wharf"
+    },
+    {
+      "id": "reading-10-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 11.1, old wharf. The field party recorded 3.5 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-10-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 11.2, south inlet. The field party recorded 3.8 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-10-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 11.3, gravel shelf. The field party recorded 0.4 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-10-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 11.4, upper bend. The field party recorded 0.7 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-10-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 11.5, landing steps. The field party recorded 1 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-10-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 11.6, sluice meadow. The field party recorded 1.3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-10-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 11.7, western marsh. The field party recorded 1.6 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-10-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 11.8, low crossing. The field party recorded 1.9 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "section-11",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 12 · south inlet"
+    },
+    {
+      "id": "reading-11-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 12.1, south inlet. The field party recorded 0.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-11-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 12.2, gravel shelf. The field party recorded 0.8 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-11-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 12.3, upper bend. The field party recorded 1.1 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-11-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 12.4, landing steps. The field party recorded 1.4 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-11-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 12.5, sluice meadow. The field party recorded 1.7 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-11-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 12.6, western marsh. The field party recorded 2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-11-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 12.7, low crossing. The field party recorded 2.3 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-11-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 12.8, old wharf. The field party recorded 2.6 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "section-12",
+      "kind": "heading",
+      "depth": 1,
+      "text": "Transect 13 · gravel shelf"
+    },
+    {
+      "id": "reading-12-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 13.1, gravel shelf. The field party recorded 1.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-12-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 13.2, upper bend. The field party recorded 1.5 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-12-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 13.3, landing steps. The field party recorded 1.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-12-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 13.4, sluice meadow. The field party recorded 2.1 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-12-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 13.5, western marsh. The field party recorded 2.4 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-12-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 13.6, low crossing. The field party recorded 2.7 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-12-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 13.7, old wharf. The field party recorded 3 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-12-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 13.8, south inlet. The field party recorded 3.3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "section-13",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 14 · upper bend"
+    },
+    {
+      "id": "reading-13-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 14.1, upper bend. The field party recorded 1.9 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-13-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 14.2, landing steps. The field party recorded 2.2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-13-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 14.3, sluice meadow. The field party recorded 2.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-13-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 14.4, western marsh. The field party recorded 2.8 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-13-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 14.5, low crossing. The field party recorded 3.1 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-13-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 14.6, old wharf. The field party recorded 3.4 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-13-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 14.7, south inlet. The field party recorded 3.7 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-13-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 14.8, gravel shelf. The field party recorded 0.3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "section-14",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 15 · landing steps"
+    },
+    {
+      "id": "reading-14-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 15.1, landing steps. The field party recorded 2.6 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-14-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 15.2, sluice meadow. The field party recorded 2.9 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-14-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 15.3, western marsh. The field party recorded 3.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-14-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 15.4, low crossing. The field party recorded 3.5 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-14-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 15.5, old wharf. The field party recorded 3.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-14-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 15.6, south inlet. The field party recorded 0.4 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-14-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 15.7, gravel shelf. The field party recorded 0.7 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-14-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 15.8, upper bend. The field party recorded 1 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "section-15",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 16 · sluice meadow"
+    },
+    {
+      "id": "reading-15-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 16.1, sluice meadow. The field party recorded 3.3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-15-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 16.2, western marsh. The field party recorded 3.6 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-15-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 16.3, low crossing. The field party recorded 0.2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-15-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 16.4, old wharf. The field party recorded 0.5 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-15-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 16.5, south inlet. The field party recorded 0.8 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-15-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 16.6, gravel shelf. The field party recorded 1.1 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-15-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 16.7, upper bend. The field party recorded 1.4 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-15-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 16.8, landing steps. The field party recorded 1.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "section-16",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 17 · western marsh"
+    },
+    {
+      "id": "reading-16-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 17.1, western marsh. The field party recorded 0.3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-16-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 17.2, low crossing. The field party recorded 0.6 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-16-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 17.3, old wharf. The field party recorded 0.9 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-16-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 17.4, south inlet. The field party recorded 1.2 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-16-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 17.5, gravel shelf. The field party recorded 1.5 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-16-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 17.6, upper bend. The field party recorded 1.8 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-16-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 17.7, landing steps. The field party recorded 2.1 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-16-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 17.8, sluice meadow. The field party recorded 2.4 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "section-17",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 18 · low crossing"
+    },
+    {
+      "id": "reading-17-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 18.1, low crossing. The field party recorded 1 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-17-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 18.2, old wharf. The field party recorded 1.3 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-17-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 18.3, south inlet. The field party recorded 1.6 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-17-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 18.4, gravel shelf. The field party recorded 1.9 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-17-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 18.5, upper bend. The field party recorded 2.2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-17-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 18.6, landing steps. The field party recorded 2.5 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-17-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 18.7, sluice meadow. The field party recorded 2.8 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-17-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 18.8, western marsh. The field party recorded 3.1 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "section-18",
+      "kind": "heading",
+      "depth": 1,
+      "text": "Transect 19 · old wharf"
+    },
+    {
+      "id": "reading-18-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 19.1, old wharf. The field party recorded 1.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-18-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 19.2, south inlet. The field party recorded 2 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-18-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 19.3, gravel shelf. The field party recorded 2.3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-18-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 19.4, upper bend. The field party recorded 2.6 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-18-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 19.5, landing steps. The field party recorded 2.9 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-18-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 19.6, sluice meadow. The field party recorded 3.2 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-18-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 19.7, western marsh. The field party recorded 3.5 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-18-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 19.8, low crossing. The field party recorded 3.8 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "section-19",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 20 · south inlet"
+    },
+    {
+      "id": "reading-19-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 20.1, south inlet. The field party recorded 2.4 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-19-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 20.2, gravel shelf. The field party recorded 2.7 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-19-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 20.3, upper bend. The field party recorded 3 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-19-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 20.4, landing steps. The field party recorded 3.3 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-19-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 20.5, sluice meadow. The field party recorded 3.6 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-19-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 20.6, western marsh. The field party recorded 0.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-19-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 20.7, low crossing. The field party recorded 0.5 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-19-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 20.8, old wharf. The field party recorded 0.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "section-20",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 21 · gravel shelf"
+    },
+    {
+      "id": "reading-20-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 21.1, gravel shelf. The field party recorded 3.1 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-20-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 21.2, upper bend. The field party recorded 3.4 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-20-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 21.3, landing steps. The field party recorded 3.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-20-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 21.4, sluice meadow. The field party recorded 0.3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-20-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 21.5, western marsh. The field party recorded 0.6 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-20-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 21.6, low crossing. The field party recorded 0.9 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-20-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 21.7, old wharf. The field party recorded 1.2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-20-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 21.8, south inlet. The field party recorded 1.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "section-21",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 22 · upper bend"
+    },
+    {
+      "id": "reading-21-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 22.1, upper bend. The field party recorded 3.8 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-21-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 22.2, landing steps. The field party recorded 0.4 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-21-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 22.3, sluice meadow. The field party recorded 0.7 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-21-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 22.4, western marsh. The field party recorded 1 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-21-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 22.5, low crossing. The field party recorded 1.3 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-21-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 22.6, old wharf. The field party recorded 1.6 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-21-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 22.7, south inlet. The field party recorded 1.9 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-21-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 22.8, gravel shelf. The field party recorded 2.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "section-22",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 23 · landing steps"
+    },
+    {
+      "id": "reading-22-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 23.1, landing steps. The field party recorded 0.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-22-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 23.2, sluice meadow. The field party recorded 1.1 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-22-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 23.3, western marsh. The field party recorded 1.4 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-22-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 23.4, low crossing. The field party recorded 1.7 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-22-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 23.5, old wharf. The field party recorded 2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-22-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 23.6, south inlet. The field party recorded 2.3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-22-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 23.7, gravel shelf. The field party recorded 2.6 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-22-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 23.8, upper bend. The field party recorded 2.9 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "section-23",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 24 · sluice meadow"
+    },
+    {
+      "id": "reading-23-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 24.1, sluice meadow. The field party recorded 1.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-23-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 24.2, western marsh. The field party recorded 1.8 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-23-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 24.3, low crossing. The field party recorded 2.1 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-23-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 24.4, old wharf. The field party recorded 2.4 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-23-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 24.5, south inlet. The field party recorded 2.7 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-23-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 24.6, gravel shelf. The field party recorded 3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-23-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 24.7, upper bend. The field party recorded 3.3 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-23-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 24.8, landing steps. The field party recorded 3.6 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "section-24",
+      "kind": "heading",
+      "depth": 1,
+      "text": "Transect 25 · western marsh"
+    },
+    {
+      "id": "reading-24-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 25.1, western marsh. The field party recorded 2.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-24-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 25.2, low crossing. The field party recorded 2.5 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-24-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 25.3, old wharf. The field party recorded 2.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-24-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 25.4, south inlet. The field party recorded 3.1 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-24-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 25.5, gravel shelf. The field party recorded 3.4 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-24-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 25.6, upper bend. The field party recorded 3.7 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-24-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 25.7, landing steps. The field party recorded 0.3 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-24-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 25.8, sluice meadow. The field party recorded 0.6 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "section-25",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 26 · low crossing"
+    },
+    {
+      "id": "reading-25-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 26.1, low crossing. The field party recorded 2.9 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-25-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 26.2, old wharf. The field party recorded 3.2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-25-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 26.3, south inlet. The field party recorded 3.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-25-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 26.4, gravel shelf. The field party recorded 3.8 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-25-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 26.5, upper bend. The field party recorded 0.4 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-25-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 26.6, landing steps. The field party recorded 0.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-25-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 26.7, sluice meadow. The field party recorded 1 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-25-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 26.8, western marsh. The field party recorded 1.3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "section-26",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 27 · old wharf"
+    },
+    {
+      "id": "reading-26-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 27.1, old wharf. The field party recorded 3.6 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-26-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 27.2, south inlet. The field party recorded 0.2 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-26-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 27.3, gravel shelf. The field party recorded 0.5 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-26-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 27.4, upper bend. The field party recorded 0.8 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-26-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 27.5, landing steps. The field party recorded 1.1 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-26-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 27.6, sluice meadow. The field party recorded 1.4 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-26-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 27.7, western marsh. The field party recorded 1.7 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-26-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 27.8, low crossing. The field party recorded 2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "section-27",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 28 · south inlet"
+    },
+    {
+      "id": "reading-27-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 28.1, south inlet. The field party recorded 0.6 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-27-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 28.2, gravel shelf. The field party recorded 0.9 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-27-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 28.3, upper bend. The field party recorded 1.2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-27-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 28.4, landing steps. The field party recorded 1.5 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-27-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 28.5, sluice meadow. The field party recorded 1.8 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-27-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 28.6, western marsh. The field party recorded 2.1 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-27-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 28.7, low crossing. The field party recorded 2.4 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-27-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 28.8, old wharf. The field party recorded 2.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "section-28",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 29 · gravel shelf"
+    },
+    {
+      "id": "reading-28-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 29.1, gravel shelf. The field party recorded 1.3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-28-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 29.2, upper bend. The field party recorded 1.6 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-28-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 29.3, landing steps. The field party recorded 1.9 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-28-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 29.4, sluice meadow. The field party recorded 2.2 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-28-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 29.5, western marsh. The field party recorded 2.5 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-28-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 29.6, low crossing. The field party recorded 2.8 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-28-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 29.7, old wharf. The field party recorded 3.1 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-28-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 29.8, south inlet. The field party recorded 3.4 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "section-29",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 30 · upper bend"
+    },
+    {
+      "id": "reading-29-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 30.1, upper bend. The field party recorded 2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-29-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 30.2, landing steps. The field party recorded 2.3 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-29-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 30.3, sluice meadow. The field party recorded 2.6 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-29-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 30.4, western marsh. The field party recorded 2.9 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-29-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 30.5, low crossing. The field party recorded 3.2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-29-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 30.6, old wharf. The field party recorded 3.5 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-29-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 30.7, south inlet. The field party recorded 3.8 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-29-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 30.8, gravel shelf. The field party recorded 0.4 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "section-30",
+      "kind": "heading",
+      "depth": 1,
+      "text": "Transect 31 · landing steps"
+    },
+    {
+      "id": "reading-30-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 31.1, landing steps. The field party recorded 2.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-30-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 31.2, sluice meadow. The field party recorded 3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-30-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 31.3, western marsh. The field party recorded 3.3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-30-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 31.4, low crossing. The field party recorded 3.6 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-30-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 31.5, old wharf. The field party recorded 0.2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-30-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 31.6, south inlet. The field party recorded 0.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-30-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 31.7, gravel shelf. The field party recorded 0.8 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-30-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 31.8, upper bend. The field party recorded 1.1 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "section-31",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 32 · sluice meadow"
+    },
+    {
+      "id": "reading-31-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 32.1, sluice meadow. The field party recorded 3.4 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-31-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 32.2, western marsh. The field party recorded 3.7 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-31-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 32.3, low crossing. The field party recorded 0.3 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-31-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 32.4, old wharf. The field party recorded 0.6 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-31-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 32.5, south inlet. The field party recorded 0.9 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-31-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 32.6, gravel shelf. The field party recorded 1.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-31-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 32.7, upper bend. The field party recorded 1.5 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-31-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 32.8, landing steps. The field party recorded 1.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "section-32",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 33 · western marsh"
+    },
+    {
+      "id": "reading-32-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 33.1, western marsh. The field party recorded 0.4 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-32-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 33.2, low crossing. The field party recorded 0.7 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-32-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 33.3, old wharf. The field party recorded 1 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-32-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 33.4, south inlet. The field party recorded 1.3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-32-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 33.5, gravel shelf. The field party recorded 1.6 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-32-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 33.6, upper bend. The field party recorded 1.9 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-32-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 33.7, landing steps. The field party recorded 2.2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-32-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 33.8, sluice meadow. The field party recorded 2.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "section-33",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 34 · low crossing"
+    },
+    {
+      "id": "reading-33-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 34.1, low crossing. The field party recorded 1.1 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-33-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 34.2, old wharf. The field party recorded 1.4 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-33-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 34.3, south inlet. The field party recorded 1.7 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-33-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 34.4, gravel shelf. The field party recorded 2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-33-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 34.5, upper bend. The field party recorded 2.3 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-33-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 34.6, landing steps. The field party recorded 2.6 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-33-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 34.7, sluice meadow. The field party recorded 2.9 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-33-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 34.8, western marsh. The field party recorded 3.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "section-34",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 35 · old wharf"
+    },
+    {
+      "id": "reading-34-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 35.1, old wharf. The field party recorded 1.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-34-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 35.2, south inlet. The field party recorded 2.1 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-34-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 35.3, gravel shelf. The field party recorded 2.4 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-34-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 35.4, upper bend. The field party recorded 2.7 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-34-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 35.5, landing steps. The field party recorded 3 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-34-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 35.6, sluice meadow. The field party recorded 3.3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-34-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 35.7, western marsh. The field party recorded 3.6 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-34-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 35.8, low crossing. The field party recorded 0.2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "section-35",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 36 · south inlet"
+    },
+    {
+      "id": "reading-35-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 36.1, south inlet. The field party recorded 2.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-35-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 36.2, gravel shelf. The field party recorded 2.8 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-35-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 36.3, upper bend. The field party recorded 3.1 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-35-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 36.4, landing steps. The field party recorded 3.4 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-35-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 36.5, sluice meadow. The field party recorded 3.7 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-35-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 36.6, western marsh. The field party recorded 0.3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-35-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 36.7, low crossing. The field party recorded 0.6 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-35-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 36.8, old wharf. The field party recorded 0.9 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "section-36",
+      "kind": "heading",
+      "depth": 1,
+      "text": "Transect 37 · gravel shelf"
+    },
+    {
+      "id": "reading-36-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 37.1, gravel shelf. The field party recorded 3.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-36-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 37.2, upper bend. The field party recorded 3.5 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-36-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 37.3, landing steps. The field party recorded 3.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-36-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 37.4, sluice meadow. The field party recorded 0.4 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-36-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 37.5, western marsh. The field party recorded 0.7 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-36-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 37.6, low crossing. The field party recorded 1 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-36-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 37.7, old wharf. The field party recorded 1.3 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-36-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 37.8, south inlet. The field party recorded 1.6 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "section-37",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 38 · upper bend"
+    },
+    {
+      "id": "reading-37-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 38.1, upper bend. The field party recorded 0.2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-37-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 38.2, landing steps. The field party recorded 0.5 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-37-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 38.3, sluice meadow. The field party recorded 0.8 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-37-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 38.4, western marsh. The field party recorded 1.1 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-37-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 38.5, low crossing. The field party recorded 1.4 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-37-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 38.6, old wharf. The field party recorded 1.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-37-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 38.7, south inlet. The field party recorded 2 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-37-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 38.8, gravel shelf. The field party recorded 2.3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "section-38",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 39 · landing steps"
+    },
+    {
+      "id": "reading-38-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 39.1, landing steps. The field party recorded 0.9 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-38-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 39.2, sluice meadow. The field party recorded 1.2 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-38-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 39.3, western marsh. The field party recorded 1.5 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-38-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 39.4, low crossing. The field party recorded 1.8 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-38-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 39.5, old wharf. The field party recorded 2.1 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-38-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 39.6, south inlet. The field party recorded 2.4 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-38-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 39.7, gravel shelf. The field party recorded 2.7 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-38-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 39.8, upper bend. The field party recorded 3 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "section-39",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 40 · sluice meadow"
+    },
+    {
+      "id": "reading-39-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 40.1, sluice meadow. The field party recorded 1.6 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-39-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 40.2, western marsh. The field party recorded 1.9 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-39-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 40.3, low crossing. The field party recorded 2.2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-39-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 40.4, old wharf. The field party recorded 2.5 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-39-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 40.5, south inlet. The field party recorded 2.8 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-39-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 40.6, gravel shelf. The field party recorded 3.1 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-39-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 40.7, upper bend. The field party recorded 3.4 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-39-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 40.8, landing steps. The field party recorded 3.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "section-40",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 41 · western marsh"
+    },
+    {
+      "id": "reading-40-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 41.1, western marsh. The field party recorded 2.3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-40-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 41.2, low crossing. The field party recorded 2.6 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-40-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 41.3, old wharf. The field party recorded 2.9 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-40-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 41.4, south inlet. The field party recorded 3.2 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-40-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 41.5, gravel shelf. The field party recorded 3.5 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-40-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 41.6, upper bend. The field party recorded 3.8 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-40-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 41.7, landing steps. The field party recorded 0.4 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-40-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 41.8, sluice meadow. The field party recorded 0.7 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "section-41",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 42 · low crossing"
+    },
+    {
+      "id": "reading-41-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 42.1, low crossing. The field party recorded 3 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-41-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 42.2, old wharf. The field party recorded 3.3 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-41-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 42.3, south inlet. The field party recorded 3.6 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-41-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 42.4, gravel shelf. The field party recorded 0.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-41-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 42.5, upper bend. The field party recorded 0.5 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-41-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 42.6, landing steps. The field party recorded 0.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-41-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 42.7, sluice meadow. The field party recorded 1.1 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-41-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 42.8, western marsh. The field party recorded 1.4 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "section-42",
+      "kind": "heading",
+      "depth": 1,
+      "text": "Transect 43 · old wharf"
+    },
+    {
+      "id": "reading-42-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 43.1, old wharf. The field party recorded 3.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-42-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 43.2, south inlet. The field party recorded 0.3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-42-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 43.3, gravel shelf. The field party recorded 0.6 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-42-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 43.4, upper bend. The field party recorded 0.9 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-42-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 43.5, landing steps. The field party recorded 1.2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-42-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 43.6, sluice meadow. The field party recorded 1.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-42-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 43.7, western marsh. The field party recorded 1.8 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-42-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 43.8, low crossing. The field party recorded 2.1 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "section-43",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 44 · south inlet"
+    },
+    {
+      "id": "reading-43-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 44.1, south inlet. The field party recorded 0.7 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-43-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 44.2, gravel shelf. The field party recorded 1 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-43-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 44.3, upper bend. The field party recorded 1.3 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-43-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 44.4, landing steps. The field party recorded 1.6 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-43-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 44.5, sluice meadow. The field party recorded 1.9 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-43-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 44.6, western marsh. The field party recorded 2.2 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-43-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 44.7, low crossing. The field party recorded 2.5 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-43-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 44.8, old wharf. The field party recorded 2.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "section-44",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 45 · gravel shelf"
+    },
+    {
+      "id": "reading-44-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 45.1, gravel shelf. The field party recorded 1.4 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-44-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 45.2, upper bend. The field party recorded 1.7 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-44-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 45.3, landing steps. The field party recorded 2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-44-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 45.4, sluice meadow. The field party recorded 2.3 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-44-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 45.5, western marsh. The field party recorded 2.6 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-44-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 45.6, low crossing. The field party recorded 2.9 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-44-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 45.7, old wharf. The field party recorded 3.2 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-44-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 45.8, south inlet. The field party recorded 3.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "section-45",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 46 · upper bend"
+    },
+    {
+      "id": "reading-45-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 46.1, upper bend. The field party recorded 2.1 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-45-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 46.2, landing steps. The field party recorded 2.4 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-45-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 46.3, sluice meadow. The field party recorded 2.7 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-45-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 46.4, western marsh. The field party recorded 3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-45-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 46.5, low crossing. The field party recorded 3.3 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-45-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 46.6, old wharf. The field party recorded 3.6 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-45-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 46.7, south inlet. The field party recorded 0.2 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-45-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 46.8, gravel shelf. The field party recorded 0.5 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "section-46",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 47 · landing steps"
+    },
+    {
+      "id": "reading-46-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 47.1, landing steps. The field party recorded 2.8 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-46-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 47.2, sluice meadow. The field party recorded 3.1 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-46-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 47.3, western marsh. The field party recorded 3.4 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-46-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 47.4, low crossing. The field party recorded 3.7 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-46-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 47.5, old wharf. The field party recorded 0.3 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-46-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 47.6, south inlet. The field party recorded 0.6 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-46-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 47.7, gravel shelf. The field party recorded 0.9 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-46-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 47.8, upper bend. The field party recorded 1.2 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "section-47",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Transect 48 · sluice meadow"
+    },
+    {
+      "id": "reading-47-0",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Waterline at station 48.1, sluice meadow. The field party recorded 3.5 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-47-1",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Reed density at station 48.2, western marsh. The field party recorded 3.8 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-47-2",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Tidal reach at station 48.3, low crossing. The field party recorded 0.4 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-47-3",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bed slope at station 48.4, old wharf. The field party recorded 0.7 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    },
+    {
+      "id": "reading-47-4",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Wind exposure at station 48.5, south inlet. The field party recorded 1 units at the marker. A second observer checked the sight line from the landing. Review this passage alongside the preceding section when assembling the field edition."
+    },
+    {
+      "id": "reading-47-5",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Channel width at station 48.6, gravel shelf. The field party recorded 1.3 units at the marker. Repeat the observation after the next high water. Include the bank marker in the written description so another editor can recover the same position."
+    },
+    {
+      "id": "reading-47-6",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Bank cover at station 48.7, upper bend. The field party recorded 1.6 units at the marker. Compare the note with the adjacent transect before circulating the proof. Mark any shift in the survey boundary and retain the original reading in the notebook."
+    },
+    {
+      "id": "reading-47-7",
+      "kind": "note",
+      "depth": 0,
+      "text": "Sediment level at station 48.8, landing steps. The field party recorded 1.9 units at the marker. The change in footing affects the approach from the path. Record the direction of travel separately from the orientation of the measuring staff."
+    }
+  ]
+}

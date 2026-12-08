@@ -1,0 +1,37 @@
+{
+  "id": "field-notes",
+  "title": "Estuary field notes",
+  "revision": 0,
+  "blocks": [
+    {
+      "id": "arrival",
+      "kind": "heading",
+      "depth": 1,
+      "text": "Arrival at the south inlet"
+    },
+    {
+      "id": "tide",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "The tide reached the lower step shortly after dawn. A thin band of silt marked the previous waterline."
+    },
+    {
+      "id": "staff",
+      "kind": "note",
+      "depth": 0,
+      "text": "Confirm the reading against the blue staff beside the landing."
+    },
+    {
+      "id": "return",
+      "kind": "heading",
+      "depth": 2,
+      "text": "Return survey"
+    },
+    {
+      "id": "transect",
+      "kind": "paragraph",
+      "depth": 0,
+      "text": "Follow the bank to the gravel shelf and compare both observations before closing the field edition."
+    }
+  ]
+}
